@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sonetel Connector</title>
+    <script src="https://cdn.jsdelivr.net/npm/@hubspot/calling-extensions-sdk@latest/dist/main.js"></script>
+    <script defer src="demo-minimal-js.bundle.js"></script>
+
+    <style>
+        body {
+            background-color: #f5f8fa;
+            color: #33475b;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            text-align: center;
+        }
+        .container {
+            padding: 20px;
+            border-radius: 8px;
+            background: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            width: 280px;
+        }
+        .logo {
+            width: 120px;
+            margin-bottom: 20px;
+        }
+        .status-dot {
+            height: 10px;
+            width: 10px;
+            background-color: #2ecc71;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 5px;
+        }
+        h2 { font-size: 18px; margin: 10px 0; }
+        p { font-size: 14px; color: #516a83; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://sonetel.com/wp-content/uploads/2020/02/Sonetel_logo_blue.png" alt="Sonetel" class="logo">
+        <h2>Conector Sonetel</h2>
+        <p><span class="status-dot"></span> Conectado a HubSpot</p>
+        <hr>
+        <p style="font-size: 12px;">Haz clic en el teléfono de un contacto para iniciar la llamada automáticamente.</p>
+    </div>
+</body>
+</html>

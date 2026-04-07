@@ -1,0 +1,19 @@
+{
+  "name": "hubspot-sonetel-connector",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "webpack --mode production",
+    "start": "webpack serve --open"
+  },
+  "devDependencies": {
+    "html-webpack-plugin": "^5.5.0",
+    "webpack": "^5.94.0",
+    "webpack-cli": "^5.0.1",
+    "webpack-dev-server": "^5.2.1"
+  },
+  "dependencies": {
+    "@hubspot/calling-extensions-sdk": "^1.0.2",
+    "uuid": "^10.0.0"
+  }
+}
